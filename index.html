@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia HFC x Fibra</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Internet HFC x Fibra Óptica</h1>
+    <p>Material de apoio para o time de vendas</p>
+</header>
+
+<main>
+
+    <section>
+        <h2>Objetivo do material</h2>
+        <p>
+            Este documento foi criado para apoiar o time de vendas no tratamento de objeções
+            relacionadas à tecnologia de internet, principalmente quando o cliente demonstra
+            resistência ao HFC por preferir fibra óptica.
+        </p>
+        <p>
+            O foco não é discutir tecnologia, e sim ajudar o vendedor a explicar de forma simples
+            o que realmente impacta a experiência do cliente no dia a dia.
+        </p>
+    </section>
+
+    <section>
+        <h2>Tipos de internet residencial</h2>
+
+        <p><strong>Fibra Óptica (GPON)</strong></p>
+        <p>
+            Na fibra óptica, o cabo de fibra vai direto até o modem instalado na casa do cliente.
+        </p>
+        <p class="link-tecnico">
+            📘 Leitura técnica opcional:
+            <a href="https://www.researchgate.net/publication/349749519_Design_implementation_and_evaluation_of_a_Fiber_To_The_Home_FTTH_access_network_based_on_a_Giga_Passive_Optical_Network_GPON"
+               target="_blank" rel="noopener noreferrer">
+                Design and evaluation of an FTTH network based on GPON
+            </a>
+        </p>
+
+        <p><strong>HFC (Hybrid Fiber Coaxial)</strong></p>
+        <p>
+            No HFC, a fibra óptica chega até a região ou bairro, e o trecho final até a residência
+            é feito por cabo coaxial.
+        </p>
+        <p class="link-tecnico">
+            📘 Leitura técnica opcional:
+            <a href="https://doi.org/10.5281/zenodo.15052786"
+               target="_blank" rel="noopener noreferrer">
+                Redes HFC e GPON: vantagens e desvantagens comparadas
+            </a>
+        </p>
+
+        <p>
+            Em ambos os casos, a maior parte do caminho é feita por fibra óptica.
+        </p>
+    </section>
+
+    <section>
+        <h2>O que realmente muda para o cliente</h2>
+        <p>
+            No uso diário, o cliente não percebe a tecnologia utilizada.
+            Ele percebe se a internet:
+        </p>
+        <ul>
+            <li>funciona sem quedas</li>
+            <li>carrega rápido</li>
+            <li>permite assistir vídeos sem travar</li>
+            <li>atende bem para trabalho, estudo e lazer</li>
+        </ul>
+        <p>
+            Tanto a fibra GPON quanto o HFC, conseguem entregar boa velocidade
+            e estabilidade para o uso normal do dia a dia.
+        </p>
+    </section>
+
+    <section>
+        <h2>O que o cliente realmente sente no dia a dia</h2>
+        <p>
+            O cliente não compra “fibra” ou “HFC”.
+            Ele compra uma internet que:
+        </p>
+        <ul>
+            <li>não cai</li>
+            <li>não trava</li>
+            <li>responde rápido</li>
+            <li>funciona bem nos ambientes da casa</li>
+        </ul>
+        <p>
+            Esses fatores não dependem apenas da tecnologia utilizada.
+        </p>
+    </section>
+
+    <section>
+        <h2>Wi-Fi não depende da tecnologia da internet</h2>
+        <p>
+            Este é um dos principais pontos de confusão dos clientes.
+            O alcance e a qualidade do Wi-Fi não dependem se a internet é fibra ou HFC.
+        </p>
+
+        <p>O que influencia o Wi-Fi:</p>
+        <ul>
+            <li>qualidade do roteador</li>
+            <li>potência das antenas</li>
+            <li>local onde o modem está instalado</li>
+            <li>obstáculos físicos (paredes, móveis e distância)</li>
+        </ul>
+
+        <p>
+            Por isso, é comum existir fibra que só funciona bem perto do modem,
+            assim como outra tecnologia que funciona bem em vários ambientes da casa.
+        </p>
+
+        <p>
+            Wi-Fi está ligado ao equipamento e à instalação, não à tecnologia da rede.
+        </p>
+    </section>
+
+    <section>
+        <h2>Como responder às principais objeções</h2>
+
+        <button onclick="mostrarResposta(1)">Essa internet é fibra?</button>
+        <p id="resposta1" class="resposta">
+            Ela utiliza fibra óptica em grande parte do caminho.
+            O mais importante é que entrega boa velocidade e funciona bem no dia a dia.
+        </p>
+
+        <button onclick="mostrarResposta(2)">Não quero porque não é fibra</button>
+        <p id="resposta2" class="resposta">
+            Entendo. Mas o tipo de cabo não é o que define se a internet vai ser boa.
+            O que faz diferença é a estabilidade da rede e o roteador.
+            No uso diário, funciona muito bem.
+        </p>
+
+        <button onclick="mostrarResposta(3)">Fibra é melhor</button>
+        <p id="resposta3" class="resposta">
+            A fibra é uma ótima tecnologia, sim.
+            O HFC também é estável e atende muito bem.
+            Para o uso normal, a diferença quase não é percebida.
+        </p>
+    </section>
+
+    <section class="destaque">
+        <p>O cliente não compra tecnologia. Ele compra uma internet que funcione.</p>
+    </section>
+
+    <section>
+        <h2>Resumo rápido para treinamento</h2>
+        <ul>
+            <li>HFC e fibra são tecnologias diferentes</li>
+            <li>As duas funcionam bem para o uso do dia a dia</li>
+            <li>Wi-Fi não depende da tecnologia</li>
+            <li>Roteador e posição do modem fazem mais diferença</li>
+            <li>O foco da venda deve ser a experiência do cliente</li>
+        </ul>
+    </section>
+
+</main>
+
+<footer>
+    <p>Projeto interno – Guia de apoio à operação de vendas</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
